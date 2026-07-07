@@ -1,6 +1,12 @@
 ﻿# Localrepo
 
-A clean starter repository for practicing local Git workflow and simple web development. This repo now includes a small landing page, styling, JavaScript, and a beginner-friendly README.
+![Localrepo screenshot](assets/screenshot.png)
+
+A clean starter repository for practicing local Git workflow and simple web development. This repo includes a small landing page, styling, JavaScript, and a beginner-friendly README.
+
+## Live Demo
+
+https://rajesh-d-kasar.github.io/Localrepo/
 
 ## What Is Inside
 
@@ -9,9 +15,13 @@ A clean starter repository for practicing local Git workflow and simple web deve
 - `script.js` for a small interactive task list.
 - `.gitignore` for common local files.
 
-## Run
+## Run Locally
 
 Open `index.html` in a browser.
+
+## Deploy
+
+This project is deployed with GitHub Pages from the `main` branch root.
 
 ## Practice Ideas
 
